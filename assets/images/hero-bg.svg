@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 800">
+  <defs>
+    <radialGradient id="g1" cx="30%" cy="60%" r="70%">
+      <stop offset="0%" stop-color="#8B1A1A"/>
+      <stop offset="100%" stop-color="#1A0A00"/>
+    </radialGradient>
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feBlend in="SourceGraphic" mode="multiply" result="blend"/>
+      <feComposite in="blend" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="1440" height="800" fill="url(#g1)"/>
+  <rect width="1440" height="800" fill="url(#g1)" filter="url(#noise)" opacity="0.4"/>
+  <circle cx="1100" cy="400" r="300" fill="#D4831A" opacity="0.08"/>
+  <circle cx="200" cy="600" r="200" fill="#8B1A1A" opacity="0.15"/>
+  <path d="M0 600 Q360 500 720 580 Q1080 660 1440 560 L1440 800 L0 800Z" fill="#1A0A00" opacity="0.4"/>
+</svg>

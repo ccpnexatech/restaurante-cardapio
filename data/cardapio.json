@@ -1,0 +1,461 @@
+{
+  "restaurante": {
+    "nome": "Brasa & Sal",
+    "subtitulo": "Gastronomia Cearense",
+    "telefone": "5585999990002",
+    "endereco": "Rua Dragão do Mar, 1420 — Praia de Iracema, Fortaleza-CE",
+    "horarios": {
+      "segSex": { "almoco": { "abertura": "11:00", "fechamento": "15:00" }, "jantar": { "abertura": "18:00", "fechamento": "23:00" } },
+      "sabDom": { "abertura": "11:00", "fechamento": "23:00" }
+    },
+    "taxaEntrega": 5.00,
+    "freteGratis": 80.00,
+    "pedidoMinimo": 25.00
+  },
+  "categorias": [
+    {
+      "id": "carnes",
+      "nome": "Carnes na Brasa",
+      "emoji": "🥩",
+      "cor": "#8B1A1A",
+      "itens": [
+        {
+          "id": "picanha-sal-grosso",
+          "nome": "Picanha ao Sal Grosso",
+          "descricao": "300g de picanha premium grelhada na brasa de lenha, acompanha vinagrete artesanal e farofa de manteiga",
+          "preco": 68.90,
+          "precoOriginal": null,
+          "badge": "mais-pedido",
+          "disponivel": true,
+          "tags": ["sem-gluten", "proteina"],
+          "tempoEstimado": "25 min"
+        },
+        {
+          "id": "carne-sol-manteiga",
+          "nome": "Carne de Sol com Manteiga de Garrafa",
+          "descricao": "200g de carne de sol curada artesanalmente, regada com manteiga de garrafa do sertão, acompanha macaxeira frita e baião de dois",
+          "preco": 54.90,
+          "precoOriginal": 62.00,
+          "badge": "oferta",
+          "disponivel": true,
+          "tags": ["sem-gluten", "regional"],
+          "tempoEstimado": "20 min"
+        },
+        {
+          "id": "cordeiro-assado",
+          "nome": "Paleta de Cordeiro Assada",
+          "descricao": "Paleta inteira de cordeiro assada lentamente com ervas da caatinga, alho e limão. Serve 2 pessoas",
+          "preco": 98.00,
+          "precoOriginal": null,
+          "badge": "novo",
+          "disponivel": true,
+          "tags": ["sem-gluten", "proteina", "serve-2"],
+          "tempoEstimado": "35 min"
+        },
+        {
+          "id": "frango-brasa",
+          "nome": "Frango na Brasa Inteiro",
+          "descricao": "Frango caipira temperado com chimichurri de ervas frescas, assado na brasa por 45 minutos. Serve 2 pessoas",
+          "preco": 72.00,
+          "precoOriginal": null,
+          "badge": "mais-pedido",
+          "disponivel": true,
+          "tags": ["sem-gluten", "serve-2"],
+          "tempoEstimado": "40 min"
+        },
+        {
+          "id": "costela-bovina",
+          "nome": "Costela Bovina Assada 12h",
+          "descricao": "Costela bovina assada durante 12 horas em forno de barro, temperada com sal grosso e alecrim. Serve 3 pessoas",
+          "preco": 145.00,
+          "precoOriginal": null,
+          "badge": null,
+          "disponivel": true,
+          "tags": ["sem-gluten", "proteina", "serve-3"],
+          "tempoEstimado": "Encomenda"
+        },
+        {
+          "id": "bife-ancho",
+          "nome": "Bife Ancho com Chimichurri",
+          "descricao": "350g de bife ancho importado, grelhado ao ponto certo na brasa, servido com chimichurri de ervas e batata rústica",
+          "preco": 79.90,
+          "precoOriginal": null,
+          "badge": null,
+          "disponivel": false,
+          "tags": ["sem-gluten", "proteina"],
+          "tempoEstimado": "30 min"
+        }
+      ]
+    },
+    {
+      "id": "frutos-do-mar",
+      "nome": "Frutos do Mar",
+      "emoji": "🐟",
+      "cor": "#1A6B8B",
+      "itens": [
+        {
+          "id": "moqueca-camarao",
+          "nome": "Moqueca de Camarão Cearense",
+          "descricao": "Camarão cinza fresco cozido em leite de coco, tomate, pimentão e azeite de dendê. Acompanha arroz branco e pirão",
+          "preco": 84.90,
+          "precoOriginal": null,
+          "badge": "mais-pedido",
+          "disponivel": true,
+          "tags": ["sem-gluten", "frutos-do-mar"],
+          "tempoEstimado": "30 min"
+        },
+        {
+          "id": "lagosta-grelhada",
+          "nome": "Lagosta Grelhada na Manteiga",
+          "descricao": "Lagosta fresca de Fortaleza grelhada com manteiga de alho, limão siciliano e ervas finas. Acompanha purê de batata trufado",
+          "preco": 189.00,
+          "precoOriginal": null,
+          "badge": "novo",
+          "disponivel": true,
+          "tags": ["sem-gluten", "premium", "frutos-do-mar"],
+          "tempoEstimado": "25 min"
+        },
+        {
+          "id": "peixe-brasa",
+          "nome": "Filé de Peixe na Brasa",
+          "descricao": "Filé de bijupirá fresco grelhado na folha de bananeira com temperos da culinária cearense. Acompanha arroz e farofa",
+          "preco": 62.90,
+          "precoOriginal": 72.00,
+          "badge": "oferta",
+          "disponivel": true,
+          "tags": ["sem-gluten", "frutos-do-mar", "regional"],
+          "tempoEstimado": "20 min"
+        },
+        {
+          "id": "casquinha-siri",
+          "nome": "Casquinha de Siri Gratinada",
+          "descricao": "Carne de siri refogada com legumes, coberta com catupiry e gratinada no forno. Porção com 4 unidades",
+          "preco": 42.90,
+          "precoOriginal": null,
+          "badge": null,
+          "disponivel": true,
+          "tags": ["frutos-do-mar"],
+          "tempoEstimado": "15 min"
+        },
+        {
+          "id": "caldeirada-frutos",
+          "nome": "Caldeirada de Frutos do Mar",
+          "descricao": "Combinação de camarão, lula, mexilhão e peixe em caldo de tomate e leite de coco. Acompanha arroz branco e pirão. Serve 2",
+          "preco": 96.00,
+          "precoOriginal": null,
+          "badge": null,
+          "disponivel": true,
+          "tags": ["sem-gluten", "frutos-do-mar", "serve-2"],
+          "tempoEstimado": "35 min"
+        },
+        {
+          "id": "lula-grelhada",
+          "nome": "Lula Grelhada com Alho e Azeite",
+          "descricao": "Anéis de lula fresca salteados no alho dourado com azeite de oliva extravirgem, finalizados com salsinha e limão",
+          "preco": 52.90,
+          "precoOriginal": null,
+          "badge": null,
+          "disponivel": true,
+          "tags": ["sem-gluten", "frutos-do-mar"],
+          "tempoEstimado": "15 min"
+        }
+      ]
+    },
+    {
+      "id": "acompanhamentos",
+      "nome": "Acompanhamentos",
+      "emoji": "🍚",
+      "cor": "#D4831A",
+      "itens": [
+        {
+          "id": "baiao-dois",
+          "nome": "Baião de Dois Tradicional",
+          "descricao": "Arroz com feijão de corda, queijo coalho, charque, manteiga de garrafa e coentro fresco. Receita da vovó",
+          "preco": 22.90,
+          "precoOriginal": null,
+          "badge": "mais-pedido",
+          "disponivel": true,
+          "tags": ["vegetariano", "regional"],
+          "tempoEstimado": "10 min"
+        },
+        {
+          "id": "macaxeira-frita",
+          "nome": "Macaxeira Frita Crocante",
+          "descricao": "Macaxeira cozida e frita até dourar, temperada com sal e alho, servida com molho de pimenta caseiro",
+          "preco": 18.90,
+          "precoOriginal": null,
+          "badge": null,
+          "disponivel": true,
+          "tags": ["vegano", "sem-gluten", "regional"],
+          "tempoEstimado": "15 min"
+        },
+        {
+          "id": "farofa-manteiga",
+          "nome": "Farofa de Manteiga com Ovos",
+          "descricao": "Farofa artesanal de farinha de mandioca torrada com manteiga de garrafa, ovos mexidos e cheiro-verde",
+          "preco": 16.90,
+          "precoOriginal": null,
+          "badge": null,
+          "disponivel": true,
+          "tags": ["regional"],
+          "tempoEstimado": "10 min"
+        },
+        {
+          "id": "arroz-coco",
+          "nome": "Arroz de Coco",
+          "descricao": "Arroz cozido em leite de coco com pedaços de coco ralado fresco. Levemente adocicado, perfeito com peixes",
+          "preco": 19.90,
+          "precoOriginal": null,
+          "badge": "novo",
+          "disponivel": true,
+          "tags": ["vegano", "sem-gluten", "regional"],
+          "tempoEstimado": "15 min"
+        },
+        {
+          "id": "pirao-peixe",
+          "nome": "Pirão de Peixe Artesanal",
+          "descricao": "Pirão cremoso feito com caldo de cabeça de peixe, farinha de mandioca e temperos cearenses. Tradição pura",
+          "preco": 14.90,
+          "precoOriginal": null,
+          "badge": null,
+          "disponivel": true,
+          "tags": ["sem-gluten", "regional"],
+          "tempoEstimado": "10 min"
+        },
+        {
+          "id": "vinagrete-nordestino",
+          "nome": "Vinagrete Nordestino",
+          "descricao": "Tomate, cebola, pimentão, coentro e pimenta de cheiro marinados no azeite e limão. Frescor que completa a brasa",
+          "preco": 12.90,
+          "precoOriginal": null,
+          "badge": null,
+          "disponivel": true,
+          "tags": ["vegano", "sem-gluten"],
+          "tempoEstimado": "5 min"
+        }
+      ]
+    },
+    {
+      "id": "entradas",
+      "nome": "Entradas",
+      "emoji": "🥗",
+      "cor": "#2D6A4F",
+      "itens": [
+        {
+          "id": "caldo-mocoto",
+          "nome": "Caldo de Mocotó",
+          "descricao": "Caldo tradicional de mocotó cozido por horas com legumes, alho e temperos sertanejos. Servido bem quente com torradinhas",
+          "preco": 24.90,
+          "precoOriginal": null,
+          "badge": "mais-pedido",
+          "disponivel": true,
+          "tags": ["sem-gluten", "regional"],
+          "tempoEstimado": "10 min"
+        },
+        {
+          "id": "queijo-coalho-grelhado",
+          "nome": "Queijo Coalho Grelhado",
+          "descricao": "Palito de queijo coalho artesanal grelhado na brasa até dourar, servido com geleia de goiaba e mel de abelha",
+          "preco": 28.90,
+          "precoOriginal": null,
+          "badge": null,
+          "disponivel": true,
+          "tags": ["vegetariano", "sem-gluten"],
+          "tempoEstimado": "10 min"
+        },
+        {
+          "id": "dadinho-tapioca",
+          "nome": "Dadinho de Tapioca com Brie",
+          "descricao": "Dadinhos crocantes de tapioca com queijo brie derretido, servidos com geleia de pimenta malagueta",
+          "preco": 32.90,
+          "precoOriginal": 38.00,
+          "badge": "oferta",
+          "disponivel": true,
+          "tags": ["vegetariano", "sem-gluten"],
+          "tempoEstimado": "12 min"
+        },
+        {
+          "id": "bolinho-bacalhau",
+          "nome": "Bolinho de Bacalhau da Casa",
+          "descricao": "Bolinhos fritos de bacalhau desfiado com batata, azeite e salsinha. Porção com 6 unidades acompanha aioli de limão",
+          "preco": 34.90,
+          "precoOriginal": null,
+          "badge": null,
+          "disponivel": true,
+          "tags": ["frutos-do-mar"],
+          "tempoEstimado": "15 min"
+        },
+        {
+          "id": "carpaccio-carne-sol",
+          "nome": "Carpaccio de Carne de Sol",
+          "descricao": "Fatias finíssimas de carne de sol com parmesão, alcaparras, rúcula e azeite trufado. Releitura nordestina sofisticada",
+          "preco": 38.90,
+          "precoOriginal": null,
+          "badge": "novo",
+          "disponivel": true,
+          "tags": ["sem-gluten"],
+          "tempoEstimado": "10 min"
+        },
+        {
+          "id": "camarao-alho-oleo",
+          "nome": "Camarão no Alho e Óleo",
+          "descricao": "Camarões médios salteados no alho dourado com azeite de oliva, pimenta-do-reino e limão. Entrada irresistível",
+          "preco": 44.90,
+          "precoOriginal": null,
+          "badge": null,
+          "disponivel": true,
+          "tags": ["sem-gluten", "frutos-do-mar"],
+          "tempoEstimado": "12 min"
+        }
+      ]
+    },
+    {
+      "id": "sobremesas",
+      "nome": "Sobremesas",
+      "emoji": "🍰",
+      "cor": "#B5591A",
+      "itens": [
+        {
+          "id": "cartola-tradicional",
+          "nome": "Cartola Tradicional",
+          "descricao": "Banana frita com queijo coalho grelhado, polvilhado com açúcar e canela. O doce mais cearense que existe",
+          "preco": 19.90,
+          "precoOriginal": null,
+          "badge": "mais-pedido",
+          "disponivel": true,
+          "tags": ["vegetariano", "regional"],
+          "tempoEstimado": "10 min"
+        },
+        {
+          "id": "bolo-rolo",
+          "nome": "Bolo de Rolo com Sorvete",
+          "descricao": "Fatia de bolo de rolo pernambucano recheado com goiabada cascão, servido quente com sorvete de nata",
+          "preco": 24.90,
+          "precoOriginal": null,
+          "badge": null,
+          "disponivel": true,
+          "tags": ["vegetariano"],
+          "tempoEstimado": "8 min"
+        },
+        {
+          "id": "cocada-cremosa",
+          "nome": "Cocada Cremosa com Calda de Tamarindo",
+          "descricao": "Cocada artesanal cremosa feita com leite de coco, servida com calda de tamarindo e castanha de caju torrada",
+          "preco": 21.90,
+          "precoOriginal": 26.00,
+          "badge": "oferta",
+          "disponivel": true,
+          "tags": ["vegetariano", "sem-gluten", "regional"],
+          "tempoEstimado": "5 min"
+        },
+        {
+          "id": "pudim-tapioca",
+          "nome": "Pudim de Tapioca com Coco",
+          "descricao": "Pudim feito com tapioca, leite de coco e coco ralado fresco, com calda de açúcar queimado. Leve e especial",
+          "preco": 18.90,
+          "precoOriginal": null,
+          "badge": "novo",
+          "disponivel": true,
+          "tags": ["vegetariano", "sem-gluten", "regional"],
+          "tempoEstimado": "5 min"
+        },
+        {
+          "id": "mousse-maracuja",
+          "nome": "Mousse de Maracujá com Calda",
+          "descricao": "Mousse aerado de maracujá fresco com calda de frutas vermelhas e hortelã. Refrescante e tropical",
+          "preco": 17.90,
+          "precoOriginal": null,
+          "badge": null,
+          "disponivel": true,
+          "tags": ["vegetariano"],
+          "tempoEstimado": "5 min"
+        },
+        {
+          "id": "brownie-rapadura",
+          "nome": "Brownie de Chocolate com Rapadura",
+          "descricao": "Brownie intenso de chocolate 70% com pedaços de rapadura do sertão, servido morno com sorvete de creme",
+          "preco": 22.90,
+          "precoOriginal": null,
+          "badge": null,
+          "disponivel": false,
+          "tags": ["vegetariano"],
+          "tempoEstimado": "8 min"
+        }
+      ]
+    },
+    {
+      "id": "bebidas",
+      "nome": "Bebidas",
+      "emoji": "🥤",
+      "cor": "#1A5C8B",
+      "itens": [
+        {
+          "id": "suco-caju",
+          "nome": "Suco de Caju Natural",
+          "descricao": "Caju fresco do Ceará batido na hora, sem adição de açúcar. O sabor que define o Nordeste. 500ml",
+          "preco": 12.90,
+          "precoOriginal": null,
+          "badge": "mais-pedido",
+          "disponivel": true,
+          "tags": ["vegano", "sem-gluten", "regional", "natural"],
+          "tempoEstimado": "5 min"
+        },
+        {
+          "id": "agua-coco-puro",
+          "nome": "Água de Coco Natural",
+          "descricao": "Água de coco verde fresco, gelado na hora. Direto do coqueiro para o seu copo. 350ml",
+          "preco": 9.90,
+          "precoOriginal": null,
+          "badge": null,
+          "disponivel": true,
+          "tags": ["vegano", "sem-gluten", "regional", "natural"],
+          "tempoEstimado": "3 min"
+        },
+        {
+          "id": "caipirinha-maracuja",
+          "nome": "Caipirinha de Maracujá",
+          "descricao": "Cachaça artesanal cearense com maracujá fresco, limão, açúcar mascavo e gelo picado. Clássico tropical",
+          "preco": 22.90,
+          "precoOriginal": null,
+          "badge": null,
+          "disponivel": true,
+          "tags": ["bebida-alcoolica"],
+          "tempoEstimado": "5 min"
+        },
+        {
+          "id": "limonada-nordestina",
+          "nome": "Limonada Nordestina",
+          "descricao": "Limão tahiti com leite condensado, gelo e menta fresca batidos no liquidificador. Cremosa e irresistível. 500ml",
+          "preco": 14.90,
+          "precoOriginal": 18.00,
+          "badge": "oferta",
+          "disponivel": true,
+          "tags": ["vegetariano"],
+          "tempoEstimado": "5 min"
+        },
+        {
+          "id": "cerveja-artesanal",
+          "nome": "Cerveja Artesanal Fortaleza",
+          "descricao": "Cerveja artesanal produzida em Fortaleza, lata 350ml. Perfeita com carne de sol e queijo coalho",
+          "preco": 16.90,
+          "precoOriginal": null,
+          "badge": "novo",
+          "disponivel": true,
+          "tags": ["bebida-alcoolica"],
+          "tempoEstimado": "2 min"
+        },
+        {
+          "id": "suco-acerola",
+          "nome": "Suco de Acerola com Gengibre",
+          "descricao": "Acerola fresca rica em vitamina C, batida com gengibre e mel de abelha. Energético e delicioso. 400ml",
+          "preco": 13.90,
+          "precoOriginal": null,
+          "badge": null,
+          "disponivel": true,
+          "tags": ["vegano", "sem-gluten", "natural"],
+          "tempoEstimado": "5 min"
+        }
+      ]
+    }
+  ]
+}

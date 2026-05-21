@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1A0A00">
+
+  <title>Brasa & Sal — Gastronomia Cearense | Fortaleza</title>
+  <meta name="description" content="Brasa & Sal — Gastronomia Cearense em Fortaleza. Carne de sol, frutos do mar e muito sabor nordestino. Peça pelo WhatsApp e receba em até 40 minutos.">
+  <meta name="keywords" content="restaurante fortaleza, gastronomia cearense, carne de sol, frutos do mar, cardápio online, pedido whatsapp, brasa sal">
+  <meta name="author" content="Brasa & Sal Gastronomia">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:title" content="Brasa & Sal — Gastronomia Cearense">
+  <meta property="og:description" content="Peça pelo WhatsApp e receba em até 40 minutos. Carne de sol, frutos do mar e sabor nordestino de verdade.">
+  <meta property="og:url" content="https://brasaesal.com.br">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Brasa & Sal — Gastronomia Cearense">
+  <meta name="twitter:description" content="Gastronomia cearense autêntica em Fortaleza. Peça pelo WhatsApp!">
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Brasa & Sal",
+    "alternateName": "Brasa e Sal Gastronomia Cearense",
+    "description": "Gastronomia cearense autêntica com carnes na brasa, frutos do mar e pratos regionais. Entrega em Fortaleza.",
+    "url": "https://brasaesal.com.br",
+    "telephone": "+55-85-99999-0002",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Dragão do Mar, 1420",
+      "addressLocality": "Fortaleza",
+      "addressRegion": "CE",
+      "postalCode": "60060-385",
+      "addressCountry": "BR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -3.7255,
+      "longitude": -38.5197
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "11:00", "closes": "15:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "18:00", "closes": "23:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday","Sunday"], "opens": "11:00", "closes": "23:00" }
+    ],
+    "servesCuisine": ["Brazilian", "Northeastern Brazilian", "Seafood"],
+    "priceRange": "$$",
+    "hasMenu": "https://brasaesal.com.br/cardapio.html"
+  }
+  </script>
+
+  <!-- Fonts (preconnect first) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/cardapio.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+
+  <!-- Critical inline CSS -->
+  <style>
+    body { opacity: 0; transition: opacity 0.3s ease; }
+    body.loaded { opacity: 1; }
+  </style>
+</head>
+<body class="page-fade-in">
+
+  <!-- ══════════════════════════════════════════════════
+       HEADER
+  ══════════════════════════════════════════════════ -->
+  <header id="header" role="banner">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="logo" aria-label="Brasa e Sal — Página inicial">
+        <svg class="logo-flame" viewBox="0 0 40 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path class="logo-flame-path flame-anim" d="M20 2C20 2 8 14 8 24C8 30.627 13.373 36 20 36C26.627 36 32 30.627 32 24C32 19 28 16 28 16C28 16 30 22 26 26C26 26 24 20 18 18C18 18 26 10 20 2Z" fill="#D4831A"/>
+          <path d="M20 22C20 22 14 27 14 31C14 34.314 16.686 37 20 37C23.314 37 26 34.314 26 31C26 27 20 22 20 22Z" fill="#FF6B35"/>
+          <ellipse cx="20" cy="44" rx="10" ry="3" fill="rgba(212,131,26,0.3)"/>
+        </svg>
+        <div class="logo-text">
+          Brasa <span>&</span> Sal
+          <span class="logo-sub">Gastronomia Cearense</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="header-nav" aria-label="Navegação principal">
+        <a href="#destaques">Destaques</a>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#localizacao">Localização</a>
+      </nav>
+
+      <!-- Status + Cart -->
+      <div style="display:flex;align-items:center;gap:10px">
+        <div class="status-pill" aria-live="polite">
+          <span class="status-dot"></span>
+          <span class="status-text">Carregando...</span>
+        </div>
+        <button class="cart-btn" aria-label="Abrir carrinho" title="Ver carrinho">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-badge" aria-hidden="true">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Closed Banner -->
+  <div id="closed-banner" role="alert"></div>
+
+  <!-- ══════════════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════════ -->
+  <section id="hero" aria-label="Bem-vindo ao Brasa e Sal">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-grain" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="hero-content">
+
+        <div class="hero-eyebrow">
+          <span>🔥</span>
+          Fortaleza · Ceará · Desde 2018
+        </div>
+
+        <h1 class="hero-title">
+          <span class="typed-text"></span><span class="cursor" aria-hidden="true"></span>
+        </h1>
+
+        <p class="hero-sub">
+          Peça pelo WhatsApp e receba em até 40 minutos. Ingredientes frescos, receitas da tradição, sabor que você não esquece.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="cardapio.html" class="btn btn--primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2"/></svg>
+            Ver Cardápio
+          </a>
+          <button class="btn btn--secondary" onclick="window.WhatsApp?.openModal()" data-requires-open>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Fazer Pedido Agora
+          </button>
+        </div>
+
+        <div class="hero-badges">
+          <div class="hero-badge">🏆 Melhor do Ceará 2024</div>
+          <div class="hero-badge">⏱ 40min entrega</div>
+          <div class="hero-badge">💳 Pix e Cartão</div>
+          <div class="hero-badge">🕐 Seg–Sex 11h–23h</div>
+        </div>
+      </div>
+
+      <!-- Desktop visual decoration -->
+      <div class="hero-visual" aria-hidden="true">🔥</div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      <span>Deslize</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       DESTAQUES DO DIA
+  ══════════════════════════════════════════════════ -->
+  <section id="destaques" class="section section--sm">
+    <div class="container">
+      <div class="reveal" style="margin-bottom:32px">
+        <p class="hero-eyebrow" style="margin-bottom:8px">✨ Hoje no Brasa & Sal</p>
+        <h2 class="section-title section-title-line">Destaques do Dia</h2>
+        <p class="section-sub">Os pratos mais amados da nossa cozinha — escolhidos para você</p>
+      </div>
+
+      <div class="destaques-grid">
+        <!-- Card 1: Carne de Sol -->
+        <div class="destaque-card stagger-item" data-item-id="carne-sol-manteiga">
+          <div class="destaque-img">
+            <div class="destaque-img-placeholder" style="background:linear-gradient(135deg,#8B1A1A,#C0392B)">🥩</div>
+          </div>
+          <div class="destaque-body">
+            <div class="destaque-badge-row">
+              <span class="badge badge--oferta">💰 Oferta</span>
+            </div>
+            <div class="destaque-name">Carne de Sol com Manteiga de Garrafa</div>
+            <p class="destaque-desc">200g curada artesanalmente, manteiga do sertão, macaxeira frita e baião de dois</p>
+            <div class="destaque-footer">
+              <div>
+                <span class="price-original">R$ 62,00</span>
+                <span class="price">R$ 54,90</span>
+              </div>
+              <button class="add-btn" onclick="window.Carrinho?.addItem({id:'carne-sol-manteiga',nome:'Carne de Sol com Manteiga de Garrafa',preco:54.90,categoriaId:'carnes'})">
+                + Adicionar
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Moqueca -->
+        <div class="destaque-card stagger-item" data-item-id="moqueca-camarao">
+          <div class="destaque-img">
+            <div class="destaque-img-placeholder" style="background:linear-gradient(135deg,#1A5C8B,#2980B9)">🦐</div>
+          </div>
+          <div class="destaque-body">
+            <div class="destaque-badge-row">
+              <span class="badge badge--mais-pedido">🔥 Mais Pedido</span>
+            </div>
+            <div class="destaque-name">Moqueca de Camarão Cearense</div>
+            <p class="destaque-desc">Camarão fresco, leite de coco, dendê, arroz branco e pirão artesanal</p>
+            <div class="destaque-footer">
+              <span class="price">R$ 84,90</span>
+              <button class="add-btn" onclick="window.Carrinho?.addItem({id:'moqueca-camarao',nome:'Moqueca de Camarão Cearense',preco:84.90,categoriaId:'frutos-do-mar'})">
+                + Adicionar
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Dadinho -->
+        <div class="destaque-card stagger-item" data-item-id="dadinho-tapioca">
+          <div class="destaque-img">
+            <div class="destaque-img-placeholder" style="background:linear-gradient(135deg,#2D6A4F,#27AE60)">🧀</div>
+          </div>
+          <div class="destaque-body">
+            <div class="destaque-badge-row">
+              <span class="badge badge--oferta">💰 Oferta</span>
+            </div>
+            <div class="destaque-name">Dadinho de Tapioca com Brie</div>
+            <p class="destaque-desc">Crocante de tapioca, queijo brie derretido e geleia de pimenta malagueta</p>
+            <div class="destaque-footer">
+              <div>
+                <span class="price-original">R$ 38,00</span>
+                <span class="price">R$ 32,90</span>
+              </div>
+              <button class="add-btn" onclick="window.Carrinho?.addItem({id:'dadinho-tapioca',nome:'Dadinho de Tapioca com Brie',preco:32.90,categoriaId:'entradas'})">
+                + Adicionar
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:32px" class="reveal">
+        <a href="cardapio.html" class="btn btn--outline">
+          Ver cardápio completo →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       SOBRE
+  ══════════════════════════════════════════════════ -->
+  <section id="sobre" class="section">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-text reveal-left">
+          <p class="hero-eyebrow" style="background:rgba(212,131,26,0.2);margin-bottom:16px">🌵 Nossa História</p>
+          <h2 class="section-title" style="color:white;margin-bottom:20px">Seis anos alimentando <em style="font-style:italic;color:var(--color-secondary)">Fortaleza</em></h2>
+          <p>Nascemos em 2018 de uma paixão familiar pela culinária do sertão cearense. O que começou como um pequeno restaurante familiar virou referência de gastronomia autêntica em Fortaleza.</p>
+          <p>Cada prato carrega décadas de tradição — receitas que passaram de avó para neto, temperadas com ingredientes frescos direto dos produtores locais da Serra da Ibiapaba e do litoral cearense.</p>
+          <p>Nossa brasa nunca apaga. Nossa manteiga é sempre de garrafa. E o sabor? Esse é de família.</p>
+
+          <div class="sobre-diferenciais">
+            <div class="diferencial reveal">
+              <span class="diferencial-icon">🌱</span>
+              <div>
+                <h4>Ingredientes 100% Locais</h4>
+                <p>Parceria com produtores cearenses: frutos do mar do litoral, carnes do sertão, temperos da Ibiapaba.</p>
+              </div>
+            </div>
+            <div class="diferencial reveal" style="transition-delay:0.1s">
+              <span class="diferencial-icon">👨‍🍳</span>
+              <div>
+                <h4>Receitas Tradicionais</h4>
+                <p>Técnicas ancestrais nordestinas com apresentação contemporânea — sem perder a alma da culinária cearense.</p>
+              </div>
+            </div>
+            <div class="diferencial reveal" style="transition-delay:0.2s">
+              <span class="diferencial-icon">🛵</span>
+              <div>
+                <h4>Entrega em 40 Minutos</h4>
+                <p>Toda Fortaleza recebe quente e no ponto certo. Rastreamento em tempo real pelo WhatsApp.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sobre-visual reveal-right">
+          <div class="sobre-img-main">
+            <span style="position:relative;z-index:1;font-size:7rem">🍖</span>
+          </div>
+          <div class="sobre-badge-float">⭐ 4.9 · +2.800 avaliações</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       DEPOIMENTOS
+  ══════════════════════════════════════════════════ -->
+  <section id="depoimentos" class="section">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:40px">
+        <p class="hero-eyebrow" style="margin:0 auto 12px;width:fit-content">💬 O que dizem nossos clientes</p>
+        <h2 class="section-title">Avaliações Reais</h2>
+        <p class="section-sub">Mais de 2.800 pedidos entregues e avaliados com 4.9 estrelas</p>
+      </div>
+
+      <div class="depoimentos-grid">
+
+        <div class="depoimento-card stagger-item">
+          <div class="depoimento-stars">★★★★★</div>
+          <p class="depoimento-text">"A carne de sol é absurda. Nunca comi nada assim na vida. A manteiga de garrafa faz toda a diferença. Já pedi quatro vezes esse mês e pretendo pedir mais. Entrega foi rápida e o pessoal super atencioso pelo WhatsApp."</p>
+          <div class="depoimento-author">
+            <div class="depoimento-avatar" style="background:#8B1A1A">MC</div>
+            <div>
+              <div class="depoimento-name">Maria Carla S.</div>
+              <div class="depoimento-location">Meireles, Fortaleza</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="depoimento-card stagger-item">
+          <div class="depoimento-stars">★★★★★</div>
+          <p class="depoimento-text">"Moqueca de camarão de outro nível! Veio bem quente, embalada perfeitamente. O pirão artesanal é o diferencial — poucos restaurantes capricham assim. Virou meu restaurante favorito de delivery em Fortaleza."</p>
+          <div class="depoimento-author">
+            <div class="depoimento-avatar" style="background:#1A5C8B">RF</div>
+            <div>
+              <div class="depoimento-name">Rafael Fontenele</div>
+              <div class="depoimento-location">Aldeota, Fortaleza</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="depoimento-card stagger-item">
+          <div class="depoimento-stars">★★★★★</div>
+          <p class="depoimento-text">"Pedi para um jantar em família e todo mundo amou. A costela de 12 horas é espetacular — sai do osso. A cartola de sobremesa então... perfeita! Preço justo para a qualidade. Recomendo muito."</p>
+          <div class="depoimento-author">
+            <div class="depoimento-avatar" style="background:#2D6A4F">JA</div>
+            <div>
+              <div class="depoimento-name">Joana Albuquerque</div>
+              <div class="depoimento-location">Cocó, Fortaleza</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="depoimento-card stagger-item">
+          <div class="depoimento-stars">★★★★★</div>
+          <p class="depoimento-text">"Vim de São Paulo visitar a família e o Brasa & Sal foi a melhor descoberta. Comi o baião de dois mais gostoso da minha vida. Saudade de ter isso disponível em SP. Agora peço direto pelo WhatsApp quando estou em Fortaleza!"</p>
+          <div class="depoimento-author">
+            <div class="depoimento-avatar" style="background:#D4831A">TM</div>
+            <div>
+              <div class="depoimento-name">Thiago Moraes</div>
+              <div class="depoimento-location">São Paulo (visitante)</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       LOCALIZAÇÃO
+  ══════════════════════════════════════════════════ -->
+  <section id="localizacao" class="section">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:40px">
+        <p class="hero-eyebrow" style="margin:0 auto 12px;width:fit-content">📍 Nos encontre</p>
+        <h2 class="section-title">Localização & Horários</h2>
+      </div>
+
+      <div class="localizacao-grid">
+        <div class="reveal-left">
+          <h3 style="font-family:var(--font-display);margin-bottom:20px;color:var(--color-dark)">Horários de Funcionamento</h3>
+          <table class="horarios-table" aria-label="Horários de funcionamento">
+            <tbody>
+              <tr><td>Segunda-feira</td><td>11h–15h e 18h–23h</td></tr>
+              <tr><td>Terça-feira</td><td>11h–15h e 18h–23h</td></tr>
+              <tr><td>Quarta-feira</td><td>11h–15h e 18h–23h</td></tr>
+              <tr><td>Quinta-feira</td><td>11h–15h e 18h–23h</td></tr>
+              <tr><td>Sexta-feira</td><td>11h–15h e 18h–23h</td></tr>
+              <tr><td>Sábado</td><td>11h–23h (ininterrupto)</td></tr>
+              <tr><td>Domingo</td><td>11h–23h (ininterrupto)</td></tr>
+            </tbody>
+          </table>
+
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <a href="https://maps.google.com/?q=Rua+Dragão+do+Mar+1420+Fortaleza+CE" target="_blank" rel="noopener" class="contato-item">
+              <span class="contato-icon">📍</span>
+              <span>Rua Dragão do Mar, 1420 — Praia de Iracema, Fortaleza-CE</span>
+            </a>
+            <a href="tel:+5585999990002" class="contato-item">
+              <span class="contato-icon">📞</span>
+              <span>(85) 9 9999-0002</span>
+            </a>
+            <a href="https://wa.me/5585999990002" target="_blank" rel="noopener" class="contato-item">
+              <span class="contato-icon">💬</span>
+              <span>WhatsApp: (85) 9 9999-0002</span>
+            </a>
+            <a href="mailto:contato@brasaesal.com.br" class="contato-item">
+              <span class="contato-icon">✉️</span>
+              <span>contato@brasaesal.com.br</span>
+            </a>
+          </div>
+
+          <div class="raio-entrega">
+            🛵 Entregamos em toda Fortaleza · Taxa: R$ 5,00 · Grátis acima de R$ 80,00
+          </div>
+        </div>
+
+        <div class="reveal-right">
+          <a href="https://maps.google.com/?q=Rua+Dragão+do+Mar+1420+Fortaleza+CE" target="_blank" rel="noopener" class="map-placeholder" aria-label="Ver no Google Maps">
+            <span aria-hidden="true">🗺️</span>
+            <span class="map-placeholder-text">Rua Dragão do Mar, 1420<br>Praia de Iracema · Fortaleza-CE<br><strong style="color:var(--color-primary)">Clique para ver no Google Maps</strong></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════ -->
+  <footer id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <svg class="logo-flame" viewBox="0 0 40 48" fill="none" aria-hidden="true">
+              <path d="M20 2C20 2 8 14 8 24C8 30.627 13.373 36 20 36C26.627 36 32 30.627 32 24C32 19 28 16 28 16C28 16 30 22 26 26C26 26 24 20 18 18C18 18 26 10 20 2Z" fill="#D4831A"/>
+              <path d="M20 22C20 22 14 27 14 31C14 34.314 16.686 37 20 37C23.314 37 26 34.314 26 31C26 27 20 22 20 22Z" fill="#FF6B35"/>
+            </svg>
+            <div class="logo-text">Brasa <span>&</span> Sal<span class="logo-sub">Gastronomia Cearense</span></div>
+          </a>
+          <p class="footer-tagline">
+            Seis anos levando o sabor autêntico do Ceará para a sua mesa. Brasa viva, tradição preservada e amor em cada prato.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social" aria-label="Instagram">📸</a>
+            <a href="#" class="footer-social" aria-label="Facebook">👍</a>
+            <a href="https://wa.me/5585999990002" class="footer-social" aria-label="WhatsApp">💬</a>
+            <a href="#" class="footer-social" aria-label="TikTok">🎵</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Links Rápidos</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="cardapio.html">Cardápio Completo</a></li>
+            <li><a href="#destaques">Destaques</a></li>
+            <li><a href="#sobre">Nossa História</a></li>
+            <li><a href="#localizacao">Localização</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="tel:+5585999990002">(85) 9 9999-0002</a></li>
+            <li><a href="https://wa.me/5585999990002">WhatsApp</a></li>
+            <li><a href="mailto:contato@brasaesal.com.br">E-mail</a></li>
+            <li><a href="#localizacao">Ver localização</a></li>
+          </ul>
+          <div style="margin-top:20px">
+            <p style="font-size:0.78rem;color:rgba(255,255,255,0.35);margin-bottom:6px">Seg–Sex: 11h–15h / 18h–23h</p>
+            <p style="font-size:0.78rem;color:rgba(255,255,255,0.35)">Sáb–Dom: 11h–23h</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2024 Brasa & Sal Gastronomia Cearense. Todos os direitos reservados.</p>
+        <p class="footer-credit">Desenvolvido por <a href="#" target="_blank" rel="noopener">CCP NexaTech</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════════════
+       FLOATING ELEMENTS
+  ══════════════════════════════════════════════════ -->
+
+  <!-- WhatsApp Float -->
+  <a id="float-whatsapp" href="#" aria-label="Falar pelo WhatsApp" title="Falar pelo WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  </a>
+
+  <!-- Mobile Cart FAB -->
+  <button id="float-cart-mobile" aria-label="Ver carrinho" style="display:none">
+    🛒
+  </button>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- Cart Drawer (mobile/tablet) -->
+  <div id="cart-overlay" role="presentation"></div>
+  <aside id="cart-drawer" role="complementary" aria-label="Carrinho de compras">
+    <div class="cart-header">
+      <div class="cart-title">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        Seu Pedido
+        <span class="cart-badge visible" style="position:static;margin-left:4px">0</span>
+      </div>
+      <button class="cart-close" aria-label="Fechar carrinho">✕</button>
+    </div>
+    <div class="cart-items" role="list" aria-label="Itens no carrinho"></div>
+    <div class="cart-obs">
+      <label for="cart-obs-text">Observações</label>
+      <textarea id="cart-obs-text" placeholder="Alguma observação? Alergias, sem cebola, ponto da carne..." aria-label="Observações do pedido"></textarea>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-totals">
+        <div class="cart-total-row">
+          <span>Subtotal</span>
+          <span class="cart-subtotal-val">—</span>
+        </div>
+        <div class="cart-total-row">
+          <span>Taxa de entrega</span>
+          <span class="cart-taxa-val">—</span>
+        </div>
+        <div class="cart-total-row total">
+          <span>Total</span>
+          <span class="cart-total-val">—</span>
+        </div>
+      </div>
+      <div class="cart-min-warning" style="display:none"></div>
+      <button class="cart-order-btn" disabled aria-label="Fazer pedido pelo WhatsApp">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Fazer Pedido via WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- Toast Container -->
+  <div id="toast-container" role="status" aria-live="polite"></div>
+
+  <!-- JS -->
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/carrinho.js" defer></script>
+  <script src="assets/js/whatsapp.js" defer></script>
+  <script>
+    // Page load
+    document.addEventListener('DOMContentLoaded', () => {
+      document.body.classList.add('loaded');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+/* ============================================================
+   BRASA & SAL — ANIMATIONS.CSS
+   ============================================================ */
+
+/* ─── FADE IN ──────────────────────────────────────────────── */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-24px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(24px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* ─── SCALE ────────────────────────────────────────────────── */
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.85); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: scale(1); }
+  30%       { transform: scale(1.25); }
+  60%       { transform: scale(0.9); }
+  80%       { transform: scale(1.1); }
+}
+
+@keyframes popIn {
+  0%   { transform: scale(0) rotate(-12deg); opacity: 0; }
+  60%  { transform: scale(1.15) rotate(3deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+/* ─── FLAME ANIMATION ──────────────────────────────────────── */
+@keyframes flicker {
+  0%, 100% { transform: scaleY(1) scaleX(1) rotate(-1deg); }
+  20%       { transform: scaleY(1.06) scaleX(0.96) rotate(1deg); }
+  40%       { transform: scaleY(0.97) scaleX(1.02) rotate(-1deg); }
+  60%       { transform: scaleY(1.04) scaleX(0.98) rotate(1deg); }
+  80%       { transform: scaleY(0.98) scaleX(1.01) rotate(-1deg); }
+}
+
+.flame-anim {
+  display: inline-block;
+  animation: flicker 2.5s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+/* ─── STAGGER CARDS ────────────────────────────────────────── */
+.stagger-item {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.stagger-item.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Delay utilities for stagger */
+.stagger-item:nth-child(1) { transition-delay: 0ms; }
+.stagger-item:nth-child(2) { transition-delay: 80ms; }
+.stagger-item:nth-child(3) { transition-delay: 160ms; }
+.stagger-item:nth-child(4) { transition-delay: 240ms; }
+.stagger-item:nth-child(5) { transition-delay: 320ms; }
+.stagger-item:nth-child(6) { transition-delay: 400ms; }
+.stagger-item:nth-child(7) { transition-delay: 480ms; }
+.stagger-item:nth-child(8) { transition-delay: 560ms; }
+.stagger-item:nth-child(9) { transition-delay: 640ms; }
+.stagger-item:nth-child(n+10) { transition-delay: 720ms; }
+
+/* ─── HERO ENTRY ───────────────────────────────────────────── */
+.hero-eyebrow  { animation: fadeInDown 0.6s ease both; animation-delay: 0.2s; }
+.hero-title    { animation: fadeInUp 0.7s ease both;   animation-delay: 0.4s; }
+.hero-sub      { animation: fadeInUp 0.7s ease both;   animation-delay: 0.6s; }
+.hero-ctas     { animation: fadeInUp 0.7s ease both;   animation-delay: 0.75s; }
+.hero-badges   { animation: fadeInUp 0.7s ease both;   animation-delay: 0.9s; }
+
+/* ─── CART BADGE BOUNCE ────────────────────────────────────── */
+.cart-badge.bounce-anim {
+  animation: bounce 0.5s ease;
+}
+
+/* ─── SCROLL REVEAL ────────────────────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.65s cubic-bezier(0.4, 0, 0.2, 1),
+              transform 0.65s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-32px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.reveal-left.revealed {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.reveal-right {
+  opacity: 0;
+  transform: translateX(32px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.reveal-right.revealed {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ─── SHIMMER LOADING ──────────────────────────────────────── */
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: rgba(139,115,85,0.1);
+  border-radius: var(--radius-sm);
+}
+
+.skeleton::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255,255,255,0.4) 50%,
+    transparent 100%
+  );
+  animation: shimmer-bg 1.5s ease-in-out infinite;
+}
+
+@keyframes shimmer-bg {
+  from { transform: translateX(-100%); }
+  to   { transform: translateX(100%); }
+}
+
+/* ─── SECTION TITLE UNDERLINE ──────────────────────────────── */
+.section-title-line {
+  display: inline-block;
+  position: relative;
+}
+
+.section-title-line::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 48px;
+  height: 3px;
+  background: var(--color-secondary);
+  border-radius: 2px;
+  transition: width 0.5s ease;
+}
+
+.section-title-line:hover::after { width: 100%; }
+
+/* ─── PULSE RING ───────────────────────────────────────────── */
+@keyframes pulse-ring {
+  0%   { transform: scale(1); box-shadow: 0 0 0 0 rgba(212,131,26,0.4); }
+  70%  { transform: scale(1.02); box-shadow: 0 0 0 10px rgba(212,131,26,0); }
+  100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(212,131,26,0); }
+}
+
+.btn--primary.pulse { animation: pulse-ring 2s ease-in-out infinite; }
+
+/* ─── NUMBER COUNTER BADGE ─────────────────────────────────── */
+@keyframes badgeAppear {
+  from { transform: scale(0); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+
+.cart-badge { animation: none; }
+.cart-badge.just-added { animation: popIn 0.35s cubic-bezier(0.4, 0, 0.2, 1); }
+
+/* ─── PAGE LOAD ────────────────────────────────────────────── */
+.page-fade-in {
+  animation: fadeIn 0.5s ease both;
+}
+
+/* ─── REDUCED MOTION ───────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

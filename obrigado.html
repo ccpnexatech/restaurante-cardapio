@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Pedido Enviado! — Brasa & Sal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+
+  <style>
+    .thanks-page {
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--color-bg);
+      padding: 40px 20px;
+    }
+    .thanks-box {
+      background: var(--color-white);
+      border-radius: var(--radius);
+      padding: 48px 40px;
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+      box-shadow: var(--shadow-warm);
+      border: 1px solid rgba(139,115,85,0.12);
+      animation: fadeInUp 0.7s ease both;
+    }
+    .thanks-icon { font-size: 5rem; margin-bottom: 20px; display: block; }
+    .thanks-title { font-family: var(--font-display); font-size: 2.2rem; color: var(--color-dark); margin-bottom: 12px; }
+    .thanks-text { color: var(--color-gray); line-height: 1.7; margin-bottom: 32px; }
+    .thanks-eta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px;
+      background: rgba(45,106,79,0.08);
+      border: 1px solid rgba(45,106,79,0.2);
+      border-radius: var(--radius-sm);
+      color: var(--color-success);
+      font-weight: 600;
+      margin-bottom: 28px;
+    }
+    .thanks-actions { display: flex; flex-direction: column; gap: 10px; }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(32px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="thanks-page">
+    <div class="thanks-box">
+      <span class="thanks-icon">🎉</span>
+      <h1 class="thanks-title">Pedido Enviado!</h1>
+      <p class="thanks-text">
+        Sua mensagem foi enviada para o nosso WhatsApp. Em breve entraremos em contato para confirmar e te dar o tempo exato de entrega.
+      </p>
+      <div class="thanks-eta">
+        ⏱ Estimativa: 35–45 minutos para entrega
+      </div>
+      <div class="thanks-actions">
+        <a href="cardapio.html" class="btn btn--primary" style="justify-content:center">
+          ← Voltar ao Cardápio
+        </a>
+        <a href="index.html" class="btn btn--outline" style="justify-content:center">
+          Ir para o Início
+        </a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
